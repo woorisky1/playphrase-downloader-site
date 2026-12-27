@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PlayPhrase Downloader</title>
+<style>
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    font-family: "Malgun Gothic", Arial, sans-serif;
+    background: #f4f7fb;
+    color: #243449;
+    line-height: 1.8;
+}
+header {
+    background: #142238;
+    color: white;
+    padding: 65px 20px;
+    text-align: center;
+}
+header h1 { font-size: 38px; margin: 10px 0; }
+.version {
+    background: #2878c8;
+    padding: 6px 18px;
+    border-radius: 20px;
+}
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px 20px;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 18px;
+}
+.card, section {
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 3px 12px #0000000a;
+}
+section { margin: 25px 0; }
+h2, h3 { color: #245b91; }
+footer {
+    text-align: center;
+    background: #142238;
+    color: white;
+    padding: 25px;
+}
+</style>
+</head>
+<body>
+<header>
+    <span class="version">Version 0.7.0</span>
+    <h1>PlayPhrase Downloader</h1>
+    <p>영어 표현 학습을 위한 영상 클립 관리 도구</p>
+    <p>Windows · Python · Playwright</p>
+</header>
+<main>
+<h2>주요 기능</h2>
+<div class="grid">
+    <div class="card">
+        <h3>자동 검색</h3>
+        영어 표현 입력 및 검색 결과 자동 로딩
+    </div>
+    <div class="card">
+        <h3>자동 추가 로딩</h3>
+        목표 수량 설정 및 실시간 진행 상황 확인
+    </div>
+    <div class="card">
+        <h3>문장 길이 필터</h3>
+        전체 문장의 최대 단어 수 설정
+    </div>
+    <div class="card">
+        <h3>다운로드 관리</h3>
+        범위 지정, 일시정지, 재개 및 중단
+    </div>
+    <div class="card">
+        <h3>중복 방지</h3>
+        영상 식별 및 파일 무결성 검사
+    </div>
+    <div class="card">
+        <h3>자동 폴더 관리</h3>
+        검색어별 영상 분류 및 저장
+    </div>
+</div>
+<section>
+<h2>사용 방법</h2>
+<ol>
+    <li>Windows에서 프로그램 실행</li>
+    <li>학습할 영어 표현 입력</li>
+    <li>자동 검색 및 목표 수량 설정</li>
+    <li>문장 길이 필터 설정</li>
+    <li>다운로드 범위 선택</li>
+    <li>저장 폴더에서 영상 확인</li>
+</ol>
+</section>
+<section>
+<h2>개발 이력</h2>
+<p>v0.1.0 — 단일 영상 다운로드</p>
+<p>v0.2.0 — 연속 영상 다운로드</p>
+<p>v0.3.0 — 파일 및 폴더 관리</p>
+<p>v0.4.0 — 중복 방지 및 복구</p>
+<p>v0.5.0 — 다운로드 범위 및 오류 감지</p>
+<p>v0.6.0 — GUI, 자동 검색 및 단어 필터</p>
+<p>v0.7.0 — 자동 추가 로딩 및 실시간 진행률</p>
+</section>
+<section>
+<h2>이용 안내</h2>
+<p>본 프로젝트는 개인 영어 학습을 위한 독립적인 개발 프로젝트입니다.
+PlayPhrase.me의 공식 프로그램이 아닙니다.
+서비스 이용약관과 영상 저작권을 준수하고,
+허용된 영상에 한하여 이용해야 합니다.</p>
+<p>현재 소스 코드는 비공개이며, 공개 배포용 설치 파일은 제공하지 않습니다.</p>
+</section>
+</main>
+<footer>
+    PlayPhrase Downloader | Developed by Sky
+</footer>
+</body>
+</html>
